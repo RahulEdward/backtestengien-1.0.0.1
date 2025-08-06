@@ -1,0 +1,30 @@
+include README.md
+include LICENSE
+include requirements.txt
+include pyproject.toml
+include setup.py
+include MANIFEST.in
+
+# Include all Python files
+recursive-include backtest_genie *.py
+
+# Include data files
+recursive-include backtest_genie/data *.csv *.json
+recursive-include backtest_genie/templates *.html
+recursive-include backtest_genie/static *
+
+# Include examples
+recursive-include examples *.py *.md
+
+# Include documentation
+recursive-include docs *.rst *.md *.py *.bat Makefile
+
+# Exclude unnecessary files
+global-exclude *.pyc
+global-exclude *.pyo
+global-exclude *.pyd
+global-exclude __pycache__
+global-exclude .git*
+global-exclude .DS_Store
+global-exclude *.so
+global-exclude *.egg-info
